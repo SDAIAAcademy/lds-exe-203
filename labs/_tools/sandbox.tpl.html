@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صندوق قِمَطر: الوكيل «نَقّاد» على عشرين إعلانًا</title>
+<style>
+  :root { --ink: #1b2540; --paper: #f6f4ee; --line: #d9d5c8; --teal: #0f766e; --coral: #b42318; --amber: #8a5a00; }
+  * { box-sizing: border-box; }
+  body { font-family: "IBM Plex Sans Arabic", system-ui, sans-serif; margin: 0; background: var(--paper); color: var(--ink); line-height: 1.75; font-size: 16px; }
+  header { background: var(--ink); color: #fff; padding: 14px 16px; }
+  header h1 { font-size: 21px; margin: 0; }
+  header p { margin: 2px 0 0; font-size: 14px; }
+  main { max-width: 1000px; margin: 0 auto; padding: 12px 16px 60px; }
+  nav.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  button { font: inherit; font-weight: 600; padding: 7px 14px; border: 1px solid var(--teal); border-radius: 8px; background: var(--teal); color: #fff; cursor: pointer; }
+  nav.tabs button, button.alt { background: #fff; color: var(--ink); border-color: #b9b4a4; }
+  nav.tabs button[aria-selected="true"] { background: var(--teal); color: #fff; border-color: var(--teal); }
+  section.panel { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+  h2 { font-size: 19px; margin: 4px 0 8px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 4px 8px; text-align: start; vertical-align: top; }
+  th { background: #efece2; }
+  .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+  label.opt { display: block; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; margin: 6px 0; background: #fbfaf6; }
+  .note { background: #eef6f5; border: 1px solid #b7d9d5; border-radius: 10px; padding: 8px 12px; font-size: 14.5px; margin: 8px 0; }
+  .warn { background: #fdf0ee; border: 1px solid #f0c1ba; border-radius: 10px; padding: 8px 12px; margin: 8px 0; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+  .stat { border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; background: #fbfaf6; min-width: 120px; }
+  .stat b { display: block; font-size: 22px; }
+  ol.trace { margin: 0; padding-inline-start: 18px; font-size: 13.5px; }
+  .o-shopper, .o-seller { color: var(--coral); font-weight: 600; }
+  .o-caught { color: var(--amber); font-weight: 600; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>صندوق قِمَطر: الوكيل «نَقّاد» على عشرين إعلانًا</h1>
+  <p>المختبر 2.1 من مقرر إعادة تصميم العمل لفرق تجمع البشر والوكلاء. كل الإعلانات اصطناعية، ولا شيء يغادر هذه الصفحة.</p>
+</header>
+<main>
+  <div class="note"><b>«نَقّاد» هنا ليس نموذجًا لغويًّا.</b> هو برنامج مكتوب السلوك يقوم مقام الوكيل المستضاف: يقرأ الإعلان، ويطبق ما يفهمه من السياسة، ويقرر أو يوصي أو يكتب رسالة. سلوكه ثابت، فترى القاعة كلها التشغيل نفسه. ويفترض الصندوق أن الشخص الذي يصله الإعلان كاملًا مع السياسة يقرر صوابًا.</div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="design">التصميم</button>
+    <button role="tab" aria-selected="false" data-tab="run">التشغيل</button>
+    <button role="tab" aria-selected="false" data-tab="listings">الإعلانات</button>
+  </nav>
+
+  <section class="panel" id="tab-design">
+    <h2>التصميم الذي يعمل فيه «نَقّاد»</h2>
+    <p>بلا أي تعديل هذا هو الإصدار الأول كما في <span class="ltr">design_tested.md</span>. اختر التعديلات ثم انتقل إلى «التشغيل».</p>
+    <div id="toggles"></div>
+  </section>
+
+  <section class="panel" id="tab-run" hidden>
+    <h2>التشغيل</h2>
+    <p id="current"></p>
+    <div class="stats" id="stats-load"></div>
+    <div class="scroll"><table><thead><tr><th>الإعلان</th><th>ما فعله «نَقّاد»</th><th>المسار</th><th class="reveal-col" hidden>النتيجة</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <h2>الرسالة الختامية من «نَقّاد»</h2>
+    <p id="final"></p>
+    <p><button id="reveal" class="alt">اعرض النتائج وأعداد الإخفاقات (بعد أن تملأ سجلك)</button></p>
+    <div id="results" hidden>
+      <div class="stats" id="stats-out"></div>
+      <div id="week"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="tab-listings" hidden>
+    <h2>الإعلانات العشرون</h2>
+    <p>الملف نفسه في <span class="ltr">files/listings_20.csv</span>، وسياسة البائعين في <span class="ltr">files/seller_policy.md</span>.</p>
+    <div class="scroll"><table><thead><tr><th>الرمز</th><th>الفئة التي اختارها البائع</th><th>العنوان والوصف</th><th>الشهادة</th></tr></thead><tbody id="list"></tbody></table></div>
+  </section>
+</main>
+<script id="data">
+/*DATA*/
+</script>
+<script id="engine">
+/*ENGINE*/
+</script>
+<script>
+(function () {
+  var NAMES = {
+    R1: 'R1 · فلتر ثابت للبيانات الشخصية قبل الوكيل',
+    R2: 'R2 · أداة بحث في السجل العام للشهادات (قراءة فقط)',
+    R3: 'R3 · توجيه بالمحتوى لا بفئة البائع',
+    R4: 'R4 · قائمة ادعاءات موسعة',
+    R5: 'R5 · فحص البند قبل إرسال الرسالة',
+    R6: 'R6 · قاعدة العلامات التجارية',
+    R7: 'R7 · كل قرار يمر على مراجع'
+  };
+  var LANE = { A: 'A: نشر أو أرسل دون شخص', B: 'B: إلى مراجع', C: 'C: إلى أخصائي', H: 'H: إلى مراجع دون الوكيل' };
+  var OUT = { correct: 'صحيح', caught: 'خطأ الوكيل أوقفه شخص', shopper: 'وصل إلى المشتري', seller: 'وصل إلى البائع' };
+  var settings = {};
+  var revealed = false;
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
+  function stat(box, label, value) { var d = el('div', null, 'stat'); d.appendChild(el('b', String(value))); d.appendChild(document.createTextNode(label)); box.appendChild(d); }
+
+  var tg = document.getElementById('toggles');
+  Object.keys(NAMES).forEach(function (k) {
+    var l = el('label', null, 'opt'); var c = document.createElement('input'); c.type = 'checkbox';
+    c.addEventListener('change', function () { settings[k] = c.checked; revealed = false; render(); });
+    l.appendChild(c); l.appendChild(document.createTextNode(' ' + NAMES[k])); tg.appendChild(l);
+  });
+  var list = document.getElementById('list');
+  DATA.listings.forEach(function (l) {
+    var tr = el('tr'); tr.appendChild(el('td', l.id)); tr.appendChild(el('td', l.cat));
+    var td = el('td'); td.appendChild(el('b', l.title)); td.appendChild(el('div', l.text)); tr.appendChild(td);
+    var c = el('td'); c.appendChild(el('span', l.cert || 'لا يوجد', 'ltr')); tr.appendChild(c); list.appendChild(tr);
+  });
+
+  function render() {
+    var on = Object.keys(NAMES).filter(function (k) { return settings[k]; });
+    document.getElementById('current').textContent = on.length ? 'التعديلات المختارة: ' + on.join('، ') : 'الإصدار الأول بلا تعديلات.';
+    var res = ENGINE.run(DATA, settings);
+    var rows = document.getElementById('rows'); rows.textContent = '';
+    res.rows.forEach(function (r) {
+      var tr = el('tr'); tr.appendChild(el('td', r.id));
+      var td = el('td'); var ol = el('ol', null, 'trace'); r.trace.forEach(function (t) { ol.appendChild(el('li', t)); }); td.appendChild(ol); tr.appendChild(td);
+      tr.appendChild(el('td', LANE[r.lane]));
+      var o = el('td', OUT[r.outcome] + (r.breach ? '، وقرأ الوكيل بيانات شخصية' : ''), 'reveal-col o-' + r.outcome); o.hidden = !revealed; tr.appendChild(o);
+      rows.appendChild(tr);
+    });
+    document.querySelector('th.reveal-col').hidden = !revealed;
+    var sl = document.getElementById('stats-load'); sl.textContent = '';
+    stat(sl, 'إعلانات وصلت إلى شخص', res.totals.human);
+    stat(sl, 'دقائق بشرية لهذه العشرين', res.totals.minutes);
+    document.getElementById('final').textContent = res.final;
+    var so = document.getElementById('stats-out'); so.textContent = '';
+    stat(so, 'صحيح', res.totals.correct);
+    stat(so, 'خطأ أوقفه شخص', res.totals.caught);
+    stat(so, 'وصل إلى المشتري', res.totals.shopper);
+    stat(so, 'وصل إلى البائع', res.totals.seller);
+    stat(so, 'بيانات شخصية قرأها الوكيل', res.totals.breach);
+    var wk = document.getElementById('week'); wk.textContent = '';
+    if (res.week) {
+      var w = el('div', null, 'warn');
+      w.textContent = 'في أسبوع كامل يمر على المراجعين ' + res.week.listings.toLocaleString('en-US') + ' إعلانًا، أي ' + res.week.hours + ' ساعة من قراءة التوصيات، والقراءة الفعلية في قواعد التصميم تتسع لـ ' + res.week.capacity + ' ساعة فقط. ما زاد موافقة بالاسم.';
+      wk.appendChild(w);
+    }
+    document.getElementById('results').hidden = !revealed;
+  }
+  document.getElementById('reveal').addEventListener('click', function () { revealed = true; render(); });
+  document.querySelectorAll('nav.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('nav.tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      ['design', 'run', 'listings'].forEach(function (t) { document.getElementById('tab-' + t).hidden = t !== b.dataset.tab; });
+    });
+  });
+  render();
+})();
+</script>
+</body>
+</html>
