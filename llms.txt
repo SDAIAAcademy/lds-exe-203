@@ -1,0 +1,31 @@
+# إعادة تصميم العمل لفرق تجمع البشر والوكلاء
+
+> تقسّم عملية إلى مهام، وتقرر ما يؤديه الوكيل وما يبقى للإنسان، وتصمم نقاط التسليم والتصعيد، وتختبر التصميم على وكيل، وتخطط للأدوار والخبرة على ثلاث سنوات. مقرر من أكاديمية سدايا، الرمز LDS-EXE-203، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/lds-exe-203/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/lds-exe-203/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/lds-exe-203/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 12,159 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/lds-exe-203/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [اليوم 1: من المهام إلى عملية بتصميم جديد](https://sdaiaacademy.github.io/lds-exe-203/slides/day1.md): تفرز مهام مراجعة الإعلانات إلى ما يُؤتمت وما يُعزَّز وما يبقى للإنسان، ثم ترسم العملية الجديدة بنقاط تسليم يفحصها مالك ويُصعَّد منها؛ الجلسات: المهام لا الوظائف، نقاط التسليم والإشراف؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/slides/day1.html؛ نحو 4,905 من الوحدات النصية
+- [اليوم 2: الوكيل في الفريق والناس من حوله](https://sdaiaacademy.github.io/lds-exe-203/slides/day2.md): تختبر الوكيل على عشرين إعلانًا وتعدّل التصميم بما رأيت، ثم تكتب بطاقة دوره وسيناريو الأدوار والمهارات لثلاث سنوات؛ الجلسات: اختبار الوكيل وتعديل التصميم، الوكيل عضوًا في الفريق، والأدوار والخبرة؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/slides/day2.html؛ نحو 5,469 من الوحدات النصية
+- [المشروع الختامي: حزمة إعادة التصميم والمراجعة](https://sdaiaacademy.github.io/lds-exe-203/slides/capstone.md): الخريطة وبطاقة الدور والسيناريو وخطة الخبرة، تُراجَع في خمس عشرة دقيقة يحذف فيها المقيِّم دورًا فتعيد تخطيط نقاط التسليم مباشرة؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/slides/capstone.html؛ نحو 1,141 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: فرز عشرين مهمة](https://sdaiaacademy.github.io/lds-exe-203/labs/D1_1_task_sort.md): اليوم 1، الجلسة 1، 75 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/labs/D1_1_task_sort.html
+- [المختبر 1.2: إعادة تصميم مراجعة الإعلانات](https://sdaiaacademy.github.io/lds-exe-203/labs/D1_2_redesign.md): اليوم 1، الجلسة 2، 105 دقائق؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/labs/D1_2_redesign.html
+- [المختبر 2.1: «نَقّاد» على عشرين إعلانًا](https://sdaiaacademy.github.io/lds-exe-203/labs/D2_1_agent_test.md): اليوم 2، الجلسة 1، 90 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/labs/D2_1_agent_test.html
+- [المختبر 2.2: بطاقة دور الوكيل وسيناريو القوى العاملة](https://sdaiaacademy.github.io/lds-exe-203/labs/D2_2_role_card_scenario.md): اليوم 2، الجلسة 2، 90 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-exe-203/labs/D2_2_role_card_scenario.html
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/lds-exe-203/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 12,159 من الوحدات النصية
+- [context/day1.md](https://sdaiaacademy.github.io/lds-exe-203/context/day1.md): اليوم 1، نحو 4,905 من الوحدات النصية
+- [context/day2.md](https://sdaiaacademy.github.io/lds-exe-203/context/day2.md): اليوم 2، نحو 5,469 من الوحدات النصية
+- [context/capstone.md](https://sdaiaacademy.github.io/lds-exe-203/context/capstone.md): المشروع الختامي، نحو 1,141 من الوحدات النصية
